@@ -141,3 +141,7 @@ form textarea {
         width: 80%;
     }
 }
+main, article {
+    padding-top: 10px; /*Mejora*/
+    padding-left:10px; /*Mejora*/
+}
