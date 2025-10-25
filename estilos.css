@@ -1,8 +1,21 @@
+/*Mejora*/
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Mejora*/
+body{
+    background-color:#e7e9ee;
+    color:#333;
+}
 nav{
-    background-color:black;
+    background-color:#000; /*Mejora*/
     display:flex;
     justify-content:center;
     padding:15px;
+    flex-wrap:wrap;  /*Mejora*/
 }
 
 nav a{
@@ -15,14 +28,16 @@ nav a{
 nav a:hover{
     text-decoration:underline;
     color:whitesmoke;
+    transform:scale(1.1);  /*Mejora*/
 }
 
 .header-principal{
     background-color:rgb(95, 194, 95);
     color:white;
     text-align:center;
-    padding:50px;
+    padding:60px 20px ;  /*Mejora*/
     border-radius:15px;
+    margin:20px; /*Mejora*/
 }
 .header-principal h2{
     font-size:2.5em;
@@ -33,34 +48,47 @@ nav a:hover{
     justify-content:space-around;
     flex-wrap:wrap;
     margin:20px;
+    gap:20px; /*Mejora*/
 }
 .card{
     background-color: rgb(226, 223, 223);
     border-radius:10px;
-    margin:15px;
-    width:31%;
+    width:300px;  /*Mejora*/
     text-align:center;
+    padding:30px; /*Mejora*/
+}
+ /*Mejora*/
+.card:hover{
+    transform: translateY(-5px);
+    background-color: #d8ffd8;
+    cursor:pointer;
 }
 .contenedor-cards-vertical{
     display:flex;
     flex-direction:column;
     align-items:center;
-    gap:10px;
+    gap:15px; /*Mejora*/
     margin:20px;
 }
 .card-vertical{
     background-color: rgb(226, 223, 223);
     border-radius:10px;
-    margin:15px;
+    padding:25px; /*Mejora*/
     text-align:center;
-    width:30%;
+    width:60%; /*Mejora*/
 }   
+ /*Mejora*/
+.card-vertical:hover{
+    transform: translateY(-5px);
+    background-color: #d8ffd8;
+    cursor:pointer;
+}
 .footer{
     background-color:black;
     color:white;
     text-align:center;
     padding:20px;
-    margin-top:20px;
+    margin-top:30px; /*Mejora*/
 }
 
 h2 {
@@ -73,27 +101,43 @@ form {
     align-items:center;
     max-width:400px;
     margin:40px auto;
-    padding:30px 0px;
+    padding:30px; /*Mejora*/
+    background-color:#fff; /*Mejora*/
+    border-radius:10px; /*Mejora*/
 }
 form input[type="text"],
 form input[type="email"],
 form textarea {
-    /* CLAVE: Hace que el campo ocupe el 100% del ancho de su contenedor */
     width: 100%; 
-    
-    /* box-sizing asegura que el padding y border no añadan ancho extra al 100% */
     box-sizing: border-box; 
-    
-    /* Agrega separación vertical entre los campos */
     margin-bottom: 15px; 
-    /* Ajusta el relleno para que el texto tenga espacio */
     padding: 10px;
+    border-radius:5px; /*Mejora*/
+    border:1px solid #ccc; /*Mejora*/
 }
 form textarea {
-    /* Asegura una altura visible para el mensaje */
     min-height: 100px; 
 }
 .boton-enviar{
     width: 100%;
     padding: 10px 20px;
+    background-color: #5fc25f; /*Mejora*/
+    color: white; /*Mejora*/
+    border: none; /*Mejora*/
+    border-radius: 5px; /*Mejora*/
+    cursor: pointer; /*Mejora*/
+    font-size: 16px; /*Mejora*/
+}
+.boton-enviar:hover{
+    background-color: #45a045; /*Mejora*/
+}
+@media (max-width: 768px) {
+    .contenedor-cards, .contenedor-cards-vertical {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card, .card-vertical {
+        width: 80%;
+    }
 }
